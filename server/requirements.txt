@@ -1,10 +1,10 @@
 # Pinned for reproducible Docker / CI installs.
 # Bump intentionally; prefer matching versions already validated locally.
-fastapi==0.165.0
-uvicorn[standard]==0.54.0
-httpx==0.28.1
+fastapi==0.168.4
+uvicorn[standard]==0.58.0
+httpx==0.29.0
 pydantic==2.14.4
-python-multipart==0.0.34
+python-multipart==0.0.37
 defusedxml==0.7.1
 androidtvremote2==0.3.3
 pyatv==0.18.0
